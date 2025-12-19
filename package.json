@@ -1,0 +1,76 @@
+{
+  "name": "php-server-for-vsc",
+  "displayName": "PHP Server for VSC",
+  "description": "A simple PHP server manager with configurable port and settings",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "phpServerForVsc.toggleServer",
+        "title": "Toggle PHP Server"
+      },
+      {
+        "command": "phpServerForVsc.openInBrowser",
+        "title": "Open Server in Browser"
+      }
+    ],
+    "configuration": {
+      "title": "PHP Server for VSC",
+      "properties": {
+        "phpServerForVsc.port": {
+          "type": "integer",
+          "default": 3000,
+          "description": "Port number for PHP server (default: 3000)"
+        },
+        "phpServerForVsc.host": {
+          "type": "string",
+          "default": "localhost",
+          "description": "Host address for PHP server (default: localhost)"
+        },
+        "phpServerForVsc.docRoot": {
+          "type": "string",
+          "default": "",
+          "description": "Document root directory (leave empty for workspace root)"
+        },
+        "phpServerForVsc.phpPath": {
+          "type": "string",
+          "default": "php",
+          "description": "Path to PHP executable (default: php from PATH)"
+        },
+        "phpServerForVsc.autoOpenBrowser": {
+          "type": "boolean",
+          "default": false,
+          "description": "Automatically open browser when server starts"
+        },
+        "phpServerForVsc.showOutputChannel": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show output channel when server starts"
+        }
+      }
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yortem/php-server-for-vsc.git"
+  },
+  "author": "Rotem Shmueli",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/yortem/php-server-for-vsc/issues"
+  },
+  "homepage": "https://github.com/yortem/php-server-for-vsc#readme"
+}
