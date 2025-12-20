@@ -2,6 +2,7 @@
   "name": "php-server-for-vsc",
   "displayName": "PHP Server for VSC",
   "description": "A simple PHP server manager with configurable port and settings",
+  "publisher": "yortem",
   "version": "0.1.0",
   "engines": {
     "vscode": "^1.60.0"
